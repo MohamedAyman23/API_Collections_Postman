@@ -1,37 +1,18 @@
-# API Collections Repository
+# API Testing Collections (Postman)
 
-This repository contains four sets of APIs. Each collection is uploaded in a separate file in the main branch. These collections can be used for testing or developing various API services.
+Four Postman collections for practicing REST API testing. Each request includes test scripts (`pm.test`) that check status codes and response data, and collection variables are used for base URLs, IDs and tokens.
 
 ## Collections
 
-1. **Grocery Store API**
-   - This file contains the **Grocery Store Mock API** that you can use to simulate an online grocery store.
-   - You can use this API to simulate operations such as adding products to the cart, viewing products, and more.
+| File | API | Requests | What it covers |
+| --- | --- | --- | --- |
+| `Grocery Store.json` | Grocery Store API | 16 | Products, carts, cart items and orders, with GET, POST, PUT, PATCH and DELETE |
+| `Simple Book.json` | Simple Book API | 8 | Books and orders, API client registration and token authentication |
+| `Reqres.in_API.json` | Reqres.in | 6 | Listing and fetching users, and create, update and delete requests |
+| `Mock Server.json` | Mock API | 5 | Employee create, read, update and delete against a mock server |
 
-2. **MockAPI**
-   - This file contains a **MockAPI** that allows you to generate fake data for testing applications or APIs without needing a real server.
-   - You can use it to generate random data such as users, products, comments, etc.
+## Using the collections
 
-3. **Request.in API**
-   - This file contains the **Request.in API**, a tool that allows you to test APIs by creating links for sending and receiving data.
-   - You can use it to test HTTP requests and API tools in a simulated environment.
-
-4. **Simple Book API**
-   - This file contains the **Simple Book API**, which provides access to book data like title, author, and description.
-   - It can be used to test or experiment with organizing and retrieving book data via APIs.
-
-## How to Use
-
-1. **Download the Files**: You can download the files directly from the repository.
-2. **Use the Collections**: You can import these collections into your applications or testing environment.
-3. **Customization**: You can modify these collections to suit your specific needs.
-
-## Contributing
-
-If you want to contribute or improve these collections, you can:
-- Create a **Pull Request**.
-- Open **Issues** if you find any problems or would like to request new features.
-
-## License
-
-These collections are provided for free for educational and development purposes.
+1. In Postman, choose **Import** and select one of the JSON files.
+2. Set the collection variables before running, for example the base URL (`BaseURL`, `BaseUrl`, `Reqres_api` or `Mockapi`) and any `Token` the API requires.
+3. Run single requests, or run the whole collection with the Collection Runner to see the test results.
